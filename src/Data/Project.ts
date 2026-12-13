@@ -36,7 +36,7 @@ export const projects: Project[] = [
       "An autonomous machine learning pipeline built as a LangGraph graph with two self-correcting feedback loops: a data-quality gate that detects broken datasets and routes them through a cleaning agent (drops hopeless columns, target-missing rows, duplicates — then re-analyzes), and a performance gate that routes weak models through Optuna hyperparameter tuning, adopted only when it genuinely improves CV score. Every run is tracked in MLflow, preprocessing lives inside the pipeline to prevent data leakage, and the trained artifact is saved deploy-ready — with a live Streamlit UI that visualizes agents executing in real time.",
     tech: ["Python", "LangGraph", "Scikit-learn", "Optuna", "MLflow", "Streamlit", "Pandas", "NumPy", "PyYAML", "Joblib"],
     coverImage: "/projects/project2-2.png",
-    link: "https://mlpilot-ai.streamlit.app/",
+    link: "https://mlpilot.ayaza.me",
     github: "https://github.com/AyazAhmad03/MLPilot",
     
   },
